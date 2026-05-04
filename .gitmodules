@@ -4,3 +4,6 @@
 [submodule "webapp/games/gotfive"]
 	path = webapp/games/gotfive
 	url = https://github.com/aboivert/GotFive
+[submodule "webapp/games/chateau-combo"]
+	path = webapp/games/chateau-combo
+	url = https://github.com/aboivert/ChateauCombo
