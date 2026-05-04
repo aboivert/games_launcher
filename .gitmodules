@@ -1,0 +1,6 @@
+[submodule "webapp/games/mindbug"]
+	path = webapp/games/mindbug
+	url = https://github.com/aboivert/Mindbug
+[submodule "webapp/games/gotfive"]
+	path = webapp/games/gotfive
+	url = https://github.com/aboivert/GotFive

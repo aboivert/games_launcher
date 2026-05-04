@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Games Launcher</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+    <main class="container" id="main-content">
+        <div id="games-grid">
+            <!-- Les jeux seront injectés ici par JS pour plus de flexibilité -->
+        </div>
+    </main>
+
+    <div id="game-view">
+        <button id="back-button">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5L3 12m0 0l7.5-7.5M3 12h18" />
+            </svg>
+            Retour
+        </button>
+        <iframe id="game-frame" src="" title="Jeu"></iframe>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
