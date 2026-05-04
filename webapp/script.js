@@ -12,6 +12,12 @@ const games = [
         name: 'GotFive',
         path: 'games/gotfive/webapp/index.html',
         logo: 'assets/gotfive.png'
+    },
+    {
+        id: 'chateaucombo',
+        name: 'ChateauCombo',
+        path: 'games/chateau-combo/webapp/index.html',
+        logo: 'assets/chateaucombo.png'
     }
 ];
 
@@ -39,10 +45,10 @@ function launchGame(path) {
     gameFrame.src = path;
     gameView.classList.add('active');
     backButton.style.display = 'flex';
-    
+
     // On cache le contenu du launcher pour éviter les scrolls bizarres en arrière-plan
     mainContent.style.display = 'none';
-    
+
     // Empêcher le scroll sur le body
     document.body.style.overflow = 'hidden';
 
@@ -55,9 +61,9 @@ function closeGame(updateHistory = true) {
     gameView.classList.remove('active');
     backButton.style.display = 'none';
     gameFrame.src = ''; // On vide l'iframe pour arrêter les scripts/sons du jeu
-    
+
     mainContent.style.display = 'block';
-    
+
     document.body.style.overflow = 'auto';
 
     // AJOUT : Si on ferme manuellement avec le bouton "Retour", on nettoie l'historique
@@ -67,7 +73,7 @@ function closeGame(updateHistory = true) {
 }
 
 // AJOUT : Gère le bouton retour physique du téléphone ou du navigateur
-window.onpopstate = function(event) {
+window.onpopstate = function (event) {
     closeGame(false);
 };
 
